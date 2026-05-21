@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/models">
+        <file>lenet_mnist.pt</file>
+    </qresource>
+</RCC>
